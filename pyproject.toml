@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "large-tool-finder"
+version = "0.1.0"
+description = "CLI to find large software/tools by size so you can reclaim disk space."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Your Name" }]
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+large-tool-finder = "large_tool_finder.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"
